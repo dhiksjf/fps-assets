@@ -1,3 +1,4 @@
+2b62b750660b500eba80f87cefa701229448b533eed382941a4cf4302bca42d8  aaa-visual-gameplay-upgrade.zip
 28f66bc91b5ddc34e8540019890e4581de46bad4beda0d1417a16a09b77ba3f0  division-agent-rigged.zip
 ec9e77cf5ce6acb26806915eabec9935b756f1eac2874b3021a9d2035a833cef  download-animated-pistol-asset.zip
 4f6ab394ee6e96c8faca4a35d69434e6ae61cd03152abe3e159b9cae787d3655  fps-pistol-animations.zip
